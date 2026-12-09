@@ -2,15 +2,15 @@
   <img src="assets/marvel-hero-banner.jpg" alt="Marvel Skills v1.0 — 10 Lean Agent Skills, Zero Bloat, Built with Antigravity" width="100%" />
 </p>
 
-<h1 align="center">🦸 Marvel Skills <code>v1.0.0</code></h1>
+<h1 align="center">🦸 Marvel Skills <code>v1.1.0</code></h1>
 
 <p align="center">
   <strong>Assemble the right AI engineering superpower — without burning tokens or drowning in ceremony.</strong>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/skills-10%20heroes-0ea5e9?style=for-the-badge" alt="10 Skills" />
-  <img src="https://img.shields.io/badge/footprint-550%20lines%20total-10b981?style=for-the-badge" alt="550 Lines" />
+  <img src="https://img.shields.io/badge/skills-11%20heroes-0ea5e9?style=for-the-badge" alt="11 Skills" />
+  <img src="https://img.shields.io/badge/footprint-638%20lines%20total-10b981?style=for-the-badge" alt="638 Lines" />
   <img src="https://img.shields.io/badge/lock--in-zero%20(pure%20markdown)-f59e0b?style=for-the-badge" alt="Zero Lock-in" />
   <img src="https://img.shields.io/badge/built%20with-Antigravity-8b5cf6?style=for-the-badge" alt="Built with Antigravity" />
 </p>
@@ -53,6 +53,7 @@ flowchart LR
     Router -->|A vs B / Pre-Mortem| S[⏳ strange]
     Router -->|Bug / Flake / Slow| B[🧪 banner]
     Router -->|Build TDD / Spike| T[⚙️ stark]
+    Router -->|Deep Test / Regression| H[🏹 hawkeye]
     Router -->|Architecture / Plan| R[📐 reed]
     Router -->|Review / Verify / PR| D[⚖️ daredevil]
     Router -->|Multi-Task / Agents| F[🛡️ fury]
@@ -64,18 +65,20 @@ flowchart LR
     F --> D
     B --> D
     T --> D
+    H --> B
+    H --> D
     D --> J
 ```
 
 ---
 
-## 🦸 Meet the Roster (All 10 Skills Explained)
+## 🦸 Meet the Roster (All 11 Skills Explained)
 
 Every skill is a lean, single-purpose `SKILL.md` anchored to one sharp cognitive stance. Click any hero to inspect the full skill file.
 
 ### 🧭 Mission Control
 
-#### 1. [`ask-marvel`](skills/ask-marvel/SKILL.md) — *The Size-Gate Mission Router* (`29 lines`)
+#### 1. [`ask-marvel`](skills/ask-marvel/SKILL.md) — *The Size-Gate Mission Router* (`30 lines`)
 - **Superpower:** Instantly sizes your request (`S` / `Decision` / `Fuzzy` / Engineering workflow) in ≤5 lines and sends you to the leanest hero — or straight to execution.
 - **When to call:** You have a task and don't want to memorize which skill fits.
 - **Try saying:**
@@ -121,7 +124,19 @@ Every skill is a lean, single-purpose `SKILL.md` anchored to one sharp cognitive
   > `"Use stark Prototype Mode: Build a 1-file Node spike comparing token-bucket vs sliding-window fairness."`
 - **What you get:** Clean, minimal, refactor-proof tests + working vertical slices — or a runnable throwaway prototype with a captured verdict.
 
-#### 6. [`reed`](skills/reed/SKILL.md) *(Reed Richards)* — *Deep-Module Architecture, Domain Model & Plans* (`63 lines`)
+#### 6. [`hawkeye`](skills/hawkeye/SKILL.md) *(Hawkeye)* — *Deep Feature Testing, Fast Regression & Adversarial QA* (`87 lines`)
+- **Superpower:** Never misses a weak point — proves real bugs through public seams **without** silently patching production code. Four precision QA modes:
+  - **Feature Mode:** Reads a specific feature's entry points, contracts, and existing tests first → builds an ≤8-case Risk Matrix (happy path, boundaries, state/concurrency, auth, error contracts) → writes and runs real-seam tests.
+  - **Regression Mode:** Maps the **top 5–8 highest-blast-radius critical paths** + recent `git diff`, runs a fast (`≤2 min`) targeted sweep, and adds lightweight smoke tests for any unguarded vital flow.
+  - **Hunt Mode:** Attacks the feature across **6 adversarial vectors** (Boundaries/Precision, Malformed Inputs, Concurrency/State Abuse, Auth/Tenant IDOR, Downstream Failures, Contract/UI Drift) and turns every confirmed break into a failing repro test.
+  - **Live Mode:** Exercises a running API, CLI, or browser app end-to-end and captures deterministic regression tests for confirmed failures.
+- **Try saying:**
+  > `"Use hawkeye Feature Mode on src/billing/ — read the feature, write deep tests, and report any bugs."`
+  > `"Use hawkeye Regression Mode: run a fast regression on the most critical flows before release."`
+  > `"Use hawkeye Hunt Mode on our checkout endpoint to find edge-case and concurrency bugs."`
+- **What you get:** Exact test command + pass/fail summary, **Confirmed App Bugs** (with repro tests), Coverage Added, Top ≤3 Untested Risks, and clean handoff to `banner` if bugs are found.
+
+#### 7. [`reed`](skills/reed/SKILL.md) *(Reed Richards)* — *Deep-Module Architecture, Domain Model & Plans* (`63 lines`)
 - **Superpower:** Stretches complexity *inward* behind small, deep interfaces using three sharp architectural tests (**Deletion Test**, **Interface = Test Surface**, **1-vs-2 Adapter Count Rule**). Also handles lazy `GLOSSARY.md`/ADR domain modeling and turns briefs into vertical-slice plans with exact `Interfaces: Consumes/Produces`, `Global Constraints`, and `Review Focus` (top ≤5 edge cases pinned to tests).
 - **Try saying:**
   > `"Use reed Architect Mode: Audit orderService.js for deepening opportunities."`
@@ -132,7 +147,7 @@ Every skill is a lean, single-purpose `SKILL.md` anchored to one sharp cognitive
 
 ### 🚀 Ship, Coordinate & Evolve
 
-#### 7. [`daredevil`](skills/daredevil/SKILL.md) *(Daredevil)* — *2-Axis Review, Feedback Triage, Verify Gate & PRs* (`69 lines`)
+#### 8. [`daredevil`](skills/daredevil/SKILL.md) *(Daredevil)* — *2-Axis Review, Feedback Triage, Verify Gate & PRs* (`69 lines`)
 - **Superpower:** Four razor-sharp quality modes:
   - **Review Mode:** Two independent axes (**Standards + 12 Fowler Smells** vs **Spec & User Impact**) kept strictly separate so clean code never hides a broken feature.
   - **Receive Mode:** Anti-sycophancy feedback triage — verifies every comment against code first, pushes back on YAGNI, and clarifies unclear items before coding.
@@ -144,13 +159,13 @@ Every skill is a lean, single-purpose `SKILL.md` anchored to one sharp cognitive
   > `"Use daredevil PR Mode to write the PR description."`
 - **What you get:** Honest, high-signal reviews, zero sycophancy, ironclad test proof, and scannable PR descriptions.
 
-#### 8. [`fury`](skills/fury/SKILL.md) *(Nick Fury)* — *Multi-Task & Multi-Agent Orchestrator* (`65 lines`)
+#### 9. [`fury`](skills/fury/SKILL.md) *(Nick Fury)* — *Multi-Task & Multi-Agent Orchestrator* (`65 lines`)
 - **Superpower:** Runs multi-task plans cleanly across inline or parallel subagents using a **File-Ownership Task Graph** (parallelizes *only* disjoint files), a **UTF-8 Compaction Ledger**, **Rulings-not-stalls** (`Ruling: decision — why — cost if wrong`), a **`Fog:`** bucket for discovered out-of-scope bugs, risk-tiered model selection, and serialized conflict-safe merges.
 - **Try saying:**
   > `"Use fury to execute docs/plans/rate-limiter-plan.md."`
 - **What you get:** Continuous, compaction-proof execution with an exhaustive final report of `Rulings made`, `Deferred minors`, and `Fog`.
 
-#### 9. [`jarvis`](skills/jarvis/SKILL.md) *(J.A.R.V.I.S.)* — *Session Handoff & Environment Retro* (`52 lines`)
+#### 10. [`jarvis`](skills/jarvis/SKILL.md) *(J.A.R.V.I.S.)* — *Session Handoff & Environment Retro* (`52 lines`)
 - **Superpower:**
   - **Handoff Mode:** Compacts your thread into a portable snapshot (timestamp + staleness guard, Locked Decisions, **Rejected Paths & Dead Ends**, file/SHA pointers, Suggested Marvel Skills, `<REDACTED>` secrets) so switching models or threads loses zero momentum.
   - **Retro Mode:** Audits a finished session and upgrades your *environment* (mechanical mistakes → automated checks; judgement calls → `CODING_STANDARDS.md`; hunting friction → `AGENTS.md` pointers).
@@ -159,7 +174,7 @@ Every skill is a lean, single-purpose `SKILL.md` anchored to one sharp cognitive
   > `"Use jarvis Retro Mode on this session."`
 - **What you get:** Ready-to-paste handoff doc or severity-ranked environment upgrades.
 
-#### 10. [`shuri`](skills/shuri/SKILL.md) *(Shuri)* — *Skill & Agent-Doc Engineering Lab* (`51 lines`)
+#### 11. [`shuri`](skills/shuri/SKILL.md) *(Shuri)* — *Skill & Agent-Doc Engineering Lab* (`51 lines`)
 - **Superpower:** Builds and tightens `SKILL.md`, `AGENTS.md`, and `CLAUDE.md` files using **7 empirically proven laws**: pointer-first `Use when...` descriptions, RED→GREEN baseline pressure testing across ≥2 model families, form-matches-failure, positive prompting, leading words, checkable done bounds, and aggressive no-op pruning.
 - **Try saying:**
   > `"Use shuri to audit and tighten my custom deploy skill so it stops misfiring."`
@@ -174,6 +189,7 @@ Every skill is a lean, single-purpose `SKILL.md` anchored to one sharp cognitive
 | **Tiny concrete fix (≤3 files)** | `ask-marvel` → **Just ship it (0 ceremony)** |
 | **Fuzzy greenfield idea → shipped V1** | `xavier` → `strange` *(if options)* → `stark` *(Prototype if unsure)* → `reed` *(Plan)* → `fury` → `daredevil` *(Review + PR)* |
 | **Production bug / flaky test** | `banner` → `daredevil` *(Verify)* → `jarvis` *(Retro)* |
+| **Deep feature QA / fast pre-release regression** | `hawkeye` *(Feature / Regression / Hunt)* → `banner` *(if bugs found)* → `daredevil` *(Verify)* |
 | **Messy legacy god-module** | `reed` *(Architect)* → `stark` *(Build)* → `daredevil` *(Review + Verify)* |
 | **Switching models or clearing context** | `jarvis` *(Handoff)* → paste into fresh thread |
 
@@ -208,7 +224,7 @@ for d in "$(pwd)"/skills/*; do ln -sfn "$d" ~/.claude/skills/"$(basename "$d")";
 ```
 
 ### Claude Code Plugin Marketplace (Optional)
-Includes [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json) and [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) (`v1.0.0`) for native Claude Code plugin installation.
+Includes [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json) and [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) (`v1.1.0`) for native Claude Code plugin installation.
 
 ---
 

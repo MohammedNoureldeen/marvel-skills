@@ -1,8 +1,8 @@
-# Marvel Skills Roster & Workflow Map (`v1.0.0`)
+# Marvel Skills Roster & Workflow Map (`v1.1.0`)
 
 Every Marvel skill is a lean (`<100` lines), single-purpose `SKILL.md` anchored to one cognitive stance, with zero bash/CDN/tracker lock-in and pointer-first `Use when...` discovery.
 
-## Active Roster (10 Skills)
+## Active Roster (11 Skills)
 
 | Character | Skill | Cognitive Stance | Primary Modes |
 |---|---|---|---|
@@ -11,6 +11,7 @@ Every Marvel skill is a lean (`<100` lines), single-purpose `SKILL.md` anchored 
 | **Doctor Strange** | `strange` | Single-turn futures & pre-mortem | Line-1 Call · 2–4 viable options · 6-month pre-mortem · 1-way/2-way door |
 | **Bruce Banner** | `banner` | Scientific root-cause debugging | Tight red loop · Minimise · 2–4 falsifiable hypotheses · 3-fix breaker |
 | **Tony Stark** | `stark` | Vertical-slice builder & prototyper | Build Mode (seams + tracer-bullet TDD) · Prototype Mode (1-cmd spike) |
+| **Hawkeye** | `hawkeye` | Precision QA & adversarial tester | Feature Mode (deep tests) · Regression Mode (≤2m critical paths) · Hunt Mode (6 attack vectors) · Live Mode (E2E) |
 | **Reed Richards** | `reed` | Deep-module architect & planner | Architect Mode (deletion test, seams, glossary) · Plan Mode (Interfaces + Review Focus) |
 | **Daredevil** | `daredevil` | Adversarial quality & truth gate | Review (2-axis) · Receive (anti-sycophancy) · Verify (5-step gate) · PR (visual + danger) |
 | **Nick Fury** | `fury` | Multi-task / multi-agent coordinator | File-ownership graph · UTF-8 Ledger · Rulings-not-stalls · `Fog` · Serialized merge |
@@ -34,4 +35,7 @@ Bug / Flake / Performance Regression
 
 Codebase Cleanup / Refactor
   └─► reed [Architect] (deletion test + top candidate) ──► stark [Build] ──► daredevil [Review + Verify]
+
+Deep QA / Pre-Release Regression
+  └─► hawkeye [Feature / Regression / Hunt / Live] ──► banner (if bugs found) ──► daredevil [Verify]
 ```

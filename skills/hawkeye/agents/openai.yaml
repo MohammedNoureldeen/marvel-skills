@@ -1,0 +1,5 @@
+interface:
+  display_name: "Hawkeye"
+  short_description: "Deep feature testing, fast critical-path regression, adversarial edge-case hunting, and live E2E checks."
+policy:
+  allow_implicit_invocation: false

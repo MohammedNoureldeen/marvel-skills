@@ -16,6 +16,7 @@ Size the work first, pick the leanest path, and skip ceremony when direct execut
 | **Fuzzy / Learn** | Unclear problem/requirements, greenfield scope, or wants mentoring | **`xavier`** (bounded grill or mentor) |
 | **Bug / Slow** | Failing test, crash, race condition, wrong output, or perf regression | **`banner`** (repro loop → root cause) |
 | **Build / Proto** | Concrete feature/bugfix via TDD, or throwaway design prototype | **`stark`** (vertical-slice TDD or prototype) |
+| **Test / QA** | Deeply test a feature, fast critical-path regression, edge-case hunt, or live E2E | **`hawkeye`** (feature test, regression, hunt, live) |
 | **Design / Plan** | Deepening architecture, domain glossary, spec, or vertical-slice plan | **`reed`** (deep modules, spec, plan) |
 | **Review / PR** | Code review, handling review feedback, pre-completion verify, or PR body | **`daredevil`** (2-axis review, receive, verify, PR) |
 | **Orchestrate** | Multi-task / multi-agent plan execution or parallel independent work | **`fury`** (file-ownership graph + ledger) |
