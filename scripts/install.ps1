@@ -1,7 +1,7 @@
-w<#
+<#
 .SYNOPSIS
     Installs (or uninstalls) Marvel skills into Claude Code, Codex, Antigravity, and T3 Code
-    using directory junctions so edits in D:\Marvels\skills sync immediately across all tools.
+    via directory junctions so edits in D:\Marvels\skills sync immediately across all tools.
 .EXAMPLE
     .\scripts\install.ps1
     .\scripts\install.ps1 -Target claude,codex
@@ -30,10 +30,13 @@ $SkillDirs = Get-ChildItem -Path $SkillsSource -Directory
 
 # Standard user-level skill discovery paths on Windows
 $TargetMap = [ordered]@{
-    claude      = Join-Path $HOME ".claude\skills"
-    codex       = Join-Path $HOME ".agents\skills"
-    antigravity = Join-Path $HOME ".gemini\antigravity\skills"
-    t3          = Join-Path $HOME ".t3\skills"
+    claude      = @(Join-Path $HOME ".claude\skills")
+    codex       = @(Join-Path $HOME ".agents\skills")
+    antigravity = @(
+        (Join-Path $HOME ".gemini\antigravity\skills"),
+        (Join-Path $HOME ".gemini\config\skills")
+    )
+    t3          = @(Join-Path $HOME ".t3\skills")
 }
 
 $SelectedTargets = if ($Target -contains "all") {
@@ -43,7 +46,7 @@ $SelectedTargets = if ($Target -contains "all") {
 }
 
 foreach ($Tool in $SelectedTargets) {
-    $DestRoot = $TargetMap[$Tool]
+    foreach ($DestRoot in $TargetMap[$Tool]) {
     Write-Host "`n[$Tool] -> $DestRoot" -ForegroundColor Cyan
 
     if (-not $Uninstall -and -not (Test-Path $DestRoot)) {
@@ -93,6 +96,7 @@ foreach ($Tool in $SelectedTargets) {
                 Write-Host "  Linked: $($Skill.Name)" -ForegroundColor Green
             }
         }
+    }
     }
 }
 
