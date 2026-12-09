@@ -1,0 +1,5 @@
+interface:
+  display_name: "Strange"
+  short_description: "Single-turn trade-offs, 6-month pre-mortem, and reversibility call."
+policy:
+  allow_implicit_invocation: false

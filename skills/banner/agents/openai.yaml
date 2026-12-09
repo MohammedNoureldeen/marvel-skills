@@ -1,0 +1,5 @@
+interface:
+  display_name: "Banner"
+  short_description: "Scientific root-cause debugging with tight red repro loops."
+policy:
+  allow_implicit_invocation: false

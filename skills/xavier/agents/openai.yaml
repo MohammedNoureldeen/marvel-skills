@@ -1,0 +1,5 @@
+interface:
+  display_name: "Xavier"
+  short_description: "Socratic mentor and bounded problem-excavation griller."
+policy:
+  allow_implicit_invocation: false

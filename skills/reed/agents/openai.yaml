@@ -1,0 +1,5 @@
+interface:
+  display_name: "Reed"
+  short_description: "Deep-module architecture, domain modeling, and vertical-slice plans."
+policy:
+  allow_implicit_invocation: false

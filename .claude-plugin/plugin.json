@@ -1,0 +1,25 @@
+{
+  "name": "marvel",
+  "description": "Lean, empirically benchmarked Marvel character skills (ask-marvel, xavier, strange, banner, stark, reed, daredevil, fury, jarvis, shuri) fusing the best of obra/superpowers and mattpocock/skills across Claude Code, Codex, Antigravity, and T3 Code.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Marvel Skills"
+  },
+  "keywords": [
+    "skills",
+    "brainstorming",
+    "mentoring",
+    "trade-offs",
+    "debugging",
+    "tdd",
+    "architecture",
+    "code-review",
+    "orchestration",
+    "handoff",
+    "claude-code",
+    "codex",
+    "antigravity",
+    "t3-code"
+  ],
+  "skills": "./skills"
+}

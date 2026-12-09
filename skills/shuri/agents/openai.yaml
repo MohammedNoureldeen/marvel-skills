@@ -1,0 +1,5 @@
+interface:
+  display_name: "Shuri"
+  short_description: "Empirical, token-disciplined skill and agent-doc authoring lab."
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Daredevil"
+  short_description: "Two-axis code review, anti-sycophancy feedback triage, verification, and PRs."
+policy:
+  allow_implicit_invocation: false

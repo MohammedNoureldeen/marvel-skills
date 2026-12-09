@@ -1,0 +1,5 @@
+interface:
+  display_name: "Fury"
+  short_description: "Multi-task and multi-agent orchestrator with file-ownership graphs and ledgers."
+policy:
+  allow_implicit_invocation: false

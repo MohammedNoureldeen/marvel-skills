@@ -1,0 +1,5 @@
+interface:
+  display_name: "Ask Marvel"
+  short_description: "Size a request and route to xavier, strange, or direct execution."
+policy:
+  allow_implicit_invocation: false

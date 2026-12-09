@@ -1,0 +1,5 @@
+interface:
+  display_name: "Stark"
+  short_description: "Vertical-slice TDD and 1-command throwaway prototyping."
+policy:
+  allow_implicit_invocation: false

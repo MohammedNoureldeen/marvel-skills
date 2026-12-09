@@ -1,0 +1,5 @@
+interface:
+  display_name: "J.A.R.V.I.S."
+  short_description: "Portable session handoffs and environment-focused retrospectives."
+policy:
+  allow_implicit_invocation: false
