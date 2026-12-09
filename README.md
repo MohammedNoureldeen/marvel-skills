@@ -2,15 +2,15 @@
   <img src="assets/marvel-hero-banner.jpg" alt="Marvel Skills v1.0 — 10 Lean Agent Skills, Zero Bloat, Built with Antigravity" width="100%" />
 </p>
 
-<h1 align="center">🦸 Marvel Skills <code>v1.1.0</code></h1>
+<h1 align="center">🦸 Marvel Skills <code>v1.2.0</code></h1>
 
 <p align="center">
   <strong>Assemble the right AI engineering superpower — without burning tokens or drowning in ceremony.</strong>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/skills-11%20heroes-0ea5e9?style=for-the-badge" alt="11 Skills" />
-  <img src="https://img.shields.io/badge/footprint-638%20lines%20total-10b981?style=for-the-badge" alt="638 Lines" />
+  <img src="https://img.shields.io/badge/skills-12%20heroes-0ea5e9?style=for-the-badge" alt="12 Skills" />
+  <img src="https://img.shields.io/badge/footprint-714%20lines%20total-10b981?style=for-the-badge" alt="714 Lines" />
   <img src="https://img.shields.io/badge/lock--in-zero%20(pure%20markdown)-f59e0b?style=for-the-badge" alt="Zero Lock-in" />
   <img src="https://img.shields.io/badge/built%20with-Antigravity-8b5cf6?style=for-the-badge" alt="Built with Antigravity" />
 </p>
@@ -51,6 +51,7 @@ flowchart LR
     Router -->|Small ≤3 files| Ship[⚡ Skip Ceremony & Ship]
     Router -->|Fuzzy Idea / Learn| X[🧠 xavier]
     Router -->|A vs B / Pre-Mortem| S[⏳ strange]
+    Router -->|Learn from GitHub → MVP| TM[🎭 taskmaster]
     Router -->|Bug / Flake / Slow| B[🧪 banner]
     Router -->|Build TDD / Spike| T[⚙️ stark]
     Router -->|Deep Test / Regression| H[🏹 hawkeye]
@@ -61,6 +62,8 @@ flowchart LR
     Router -->|Write / Tune Skill| SH[💎 shuri]
     X --> S
     X --> R
+    TM --> R
+    TM --> T
     R --> F
     F --> D
     B --> D
@@ -72,13 +75,13 @@ flowchart LR
 
 ---
 
-## 🦸 Meet the Roster (All 11 Skills Explained)
+## 🦸 Meet the Roster (All 12 Skills Explained)
 
 Every skill is a lean, single-purpose `SKILL.md` anchored to one sharp cognitive stance. Click any hero to inspect the full skill file.
 
 ### 🧭 Mission Control
 
-#### 1. [`ask-marvel`](skills/ask-marvel/SKILL.md) — *The Size-Gate Mission Router* (`30 lines`)
+#### 1. [`ask-marvel`](skills/ask-marvel/SKILL.md) — *The Size-Gate Mission Router* (`31 lines`)
 - **Superpower:** Instantly sizes your request (`S` / `Decision` / `Fuzzy` / Engineering workflow) in ≤5 lines and sends you to the leanest hero — or straight to execution.
 - **When to call:** You have a task and don't want to memorize which skill fits.
 - **Try saying:**
@@ -105,17 +108,24 @@ Every skill is a lean, single-purpose `SKILL.md` anchored to one sharp cognitive
   > `"Use strange: Postgres vs Redis for our V1 multi-tenant rate limiter (4 Node servers, 1 week)."`
 - **What you get:** Line-1 Call + Confidence → Futures Comparison Table → Top 2 Flip Conditions → Cheapest Experiment → Handoff Block.
 
+#### 4. [`taskmaster`](skills/taskmaster/SKILL.md) *(Taskmaster)* — *Prior-Art Deep Dive & Clean-Room MVP Architect* (`75 lines`)
+- **Superpower:** Photographic reflexes for open-source engineering — instead of guessing how to build a feature, Taskmaster scouts **3–4 real GitHub repos / apps** (minimal, battle-tested, modern), reads their **actual source code** (never README fluff, capped at ≤5 key files/repo with exact `owner/repo:path` citations & license checks), extracts converged patterns + hard-won edge cases, and distills a **clean-room MVP Blueprint** tailored directly to your app's stack.
+- **Try saying:**
+  > `"Use taskmaster: Deep-dive how top GitHub apps build a fuzzy command palette and give me a clean-room MVP for our app."`
+  > `"Use taskmaster Compare Mode: Compare how Linear-style sync engines (Replicache, Zero, ElectricSQL) handle offline queues and design our V1."`
+- **What you get:** Evidence-cited Prior-Art Dossier (with licenses) → Converged Patterns & Hard-Won Traps → Clean-Room MVP Blueprint (fits into your local seam, ≤4 vertical slices, explicit V1 cuts).
+
 ---
 
 ### 🛠️ Build, Fix & Design
 
-#### 4. [`banner`](skills/banner/SKILL.md) *(Bruce Banner)* — *Scientific Root-Cause Debugging* (`52 lines`)
+#### 5. [`banner`](skills/banner/SKILL.md) *(Bruce Banner)* — *Scientific Root-Cause Debugging* (`52 lines`)
 - **Superpower:** Refuses to guess or patch symptoms. Builds a **tight, red feedback loop** first (with timeout hang-guards and `<REDACTED>` secret hygiene), generates **2–4 falsifiable hypotheses**, instruments with greppable `[DEBUG-tag]` probes, locks in a regression test, and triggers a **3-Fix Architectural Breaker** so you never thrash on a broken design.
 - **Try saying:**
   > `"Use banner: Jobs in queue.js sometimes hang waitUntilIdle() on retry and leak concurrency slots."`
 - **What you get:** Verified root cause, clean minimal fix, mutation-checked regression test, full green suite, and zero leftover debug logs.
 
-#### 5. [`stark`](skills/stark/SKILL.md) *(Tony Stark)* — *Vertical-Slice TDD & Rapid Prototyping* (`46 lines`)
+#### 6. [`stark`](skills/stark/SKILL.md) *(Tony Stark)* — *Vertical-Slice TDD & Rapid Prototyping* (`46 lines`)
 - **Superpower:** Two fast engineering modes:
   - **Build Mode:** Names the public **seam** first, then ships one **vertical tracer-bullet slice** at a time (RED → Verify RED → GREEN → Full Suite → Micro-Refactor) with independent literal assertions and error-contract probes.
   - **Prototype Mode:** Builds a **1-command runnable, in-memory throwaway spike** that prints state after every action to settle a design question in minutes.
@@ -124,7 +134,7 @@ Every skill is a lean, single-purpose `SKILL.md` anchored to one sharp cognitive
   > `"Use stark Prototype Mode: Build a 1-file Node spike comparing token-bucket vs sliding-window fairness."`
 - **What you get:** Clean, minimal, refactor-proof tests + working vertical slices — or a runnable throwaway prototype with a captured verdict.
 
-#### 6. [`hawkeye`](skills/hawkeye/SKILL.md) *(Hawkeye)* — *Deep Feature Testing, Fast Regression & Adversarial QA* (`87 lines`)
+#### 7. [`hawkeye`](skills/hawkeye/SKILL.md) *(Hawkeye)* — *Deep Feature Testing, Fast Regression & Adversarial QA* (`87 lines`)
 - **Superpower:** Never misses a weak point — proves real bugs through public seams **without** silently patching production code. Four precision QA modes:
   - **Feature Mode:** Reads a specific feature's entry points, contracts, and existing tests first → builds an ≤8-case Risk Matrix (happy path, boundaries, state/concurrency, auth, error contracts) → writes and runs real-seam tests.
   - **Regression Mode:** Maps the **top 5–8 highest-blast-radius critical paths** + recent `git diff`, runs a fast (`≤2 min`) targeted sweep, and adds lightweight smoke tests for any unguarded vital flow.
@@ -136,7 +146,7 @@ Every skill is a lean, single-purpose `SKILL.md` anchored to one sharp cognitive
   > `"Use hawkeye Hunt Mode on our checkout endpoint to find edge-case and concurrency bugs."`
 - **What you get:** Exact test command + pass/fail summary, **Confirmed App Bugs** (with repro tests), Coverage Added, Top ≤3 Untested Risks, and clean handoff to `banner` if bugs are found.
 
-#### 7. [`reed`](skills/reed/SKILL.md) *(Reed Richards)* — *Deep-Module Architecture, Domain Model & Plans* (`63 lines`)
+#### 8. [`reed`](skills/reed/SKILL.md) *(Reed Richards)* — *Deep-Module Architecture, Domain Model & Plans* (`63 lines`)
 - **Superpower:** Stretches complexity *inward* behind small, deep interfaces using three sharp architectural tests (**Deletion Test**, **Interface = Test Surface**, **1-vs-2 Adapter Count Rule**). Also handles lazy `GLOSSARY.md`/ADR domain modeling and turns briefs into vertical-slice plans with exact `Interfaces: Consumes/Produces`, `Global Constraints`, and `Review Focus` (top ≤5 edge cases pinned to tests).
 - **Try saying:**
   > `"Use reed Architect Mode: Audit orderService.js for deepening opportunities."`
@@ -147,7 +157,7 @@ Every skill is a lean, single-purpose `SKILL.md` anchored to one sharp cognitive
 
 ### 🚀 Ship, Coordinate & Evolve
 
-#### 8. [`daredevil`](skills/daredevil/SKILL.md) *(Daredevil)* — *2-Axis Review, Feedback Triage, Verify Gate & PRs* (`69 lines`)
+#### 9. [`daredevil`](skills/daredevil/SKILL.md) *(Daredevil)* — *2-Axis Review, Feedback Triage, Verify Gate & PRs* (`69 lines`)
 - **Superpower:** Four razor-sharp quality modes:
   - **Review Mode:** Two independent axes (**Standards + 12 Fowler Smells** vs **Spec & User Impact**) kept strictly separate so clean code never hides a broken feature.
   - **Receive Mode:** Anti-sycophancy feedback triage — verifies every comment against code first, pushes back on YAGNI, and clarifies unclear items before coding.
@@ -159,13 +169,13 @@ Every skill is a lean, single-purpose `SKILL.md` anchored to one sharp cognitive
   > `"Use daredevil PR Mode to write the PR description."`
 - **What you get:** Honest, high-signal reviews, zero sycophancy, ironclad test proof, and scannable PR descriptions.
 
-#### 9. [`fury`](skills/fury/SKILL.md) *(Nick Fury)* — *Multi-Task & Multi-Agent Orchestrator* (`65 lines`)
+#### 10. [`fury`](skills/fury/SKILL.md) *(Nick Fury)* — *Multi-Task & Multi-Agent Orchestrator* (`65 lines`)
 - **Superpower:** Runs multi-task plans cleanly across inline or parallel subagents using a **File-Ownership Task Graph** (parallelizes *only* disjoint files), a **UTF-8 Compaction Ledger**, **Rulings-not-stalls** (`Ruling: decision — why — cost if wrong`), a **`Fog:`** bucket for discovered out-of-scope bugs, risk-tiered model selection, and serialized conflict-safe merges.
 - **Try saying:**
   > `"Use fury to execute docs/plans/rate-limiter-plan.md."`
 - **What you get:** Continuous, compaction-proof execution with an exhaustive final report of `Rulings made`, `Deferred minors`, and `Fog`.
 
-#### 10. [`jarvis`](skills/jarvis/SKILL.md) *(J.A.R.V.I.S.)* — *Session Handoff & Environment Retro* (`52 lines`)
+#### 11. [`jarvis`](skills/jarvis/SKILL.md) *(J.A.R.V.I.S.)* — *Session Handoff & Environment Retro* (`52 lines`)
 - **Superpower:**
   - **Handoff Mode:** Compacts your thread into a portable snapshot (timestamp + staleness guard, Locked Decisions, **Rejected Paths & Dead Ends**, file/SHA pointers, Suggested Marvel Skills, `<REDACTED>` secrets) so switching models or threads loses zero momentum.
   - **Retro Mode:** Audits a finished session and upgrades your *environment* (mechanical mistakes → automated checks; judgement calls → `CODING_STANDARDS.md`; hunting friction → `AGENTS.md` pointers).
@@ -174,7 +184,7 @@ Every skill is a lean, single-purpose `SKILL.md` anchored to one sharp cognitive
   > `"Use jarvis Retro Mode on this session."`
 - **What you get:** Ready-to-paste handoff doc or severity-ranked environment upgrades.
 
-#### 11. [`shuri`](skills/shuri/SKILL.md) *(Shuri)* — *Skill & Agent-Doc Engineering Lab* (`51 lines`)
+#### 12. [`shuri`](skills/shuri/SKILL.md) *(Shuri)* — *Skill & Agent-Doc Engineering Lab* (`51 lines`)
 - **Superpower:** Builds and tightens `SKILL.md`, `AGENTS.md`, and `CLAUDE.md` files using **7 empirically proven laws**: pointer-first `Use when...` descriptions, RED→GREEN baseline pressure testing across ≥2 model families, form-matches-failure, positive prompting, leading words, checkable done bounds, and aggressive no-op pruning.
 - **Try saying:**
   > `"Use shuri to audit and tighten my custom deploy skill so it stops misfiring."`
@@ -188,6 +198,7 @@ Every skill is a lean, single-purpose `SKILL.md` anchored to one sharp cognitive
 |---|---|
 | **Tiny concrete fix (≤3 files)** | `ask-marvel` → **Just ship it (0 ceremony)** |
 | **Fuzzy greenfield idea → shipped V1** | `xavier` → `strange` *(if options)* → `stark` *(Prototype if unsure)* → `reed` *(Plan)* → `fury` → `daredevil` *(Review + PR)* |
+| **Learn how top GitHub apps do X → add MVP** | `taskmaster` *(Scout & MVP)* → `reed` *(if multi-file)* → `stark` *(Build)* → `hawkeye` *(Feature QA)* |
 | **Production bug / flaky test** | `banner` → `daredevil` *(Verify)* → `jarvis` *(Retro)* |
 | **Deep feature QA / fast pre-release regression** | `hawkeye` *(Feature / Regression / Hunt)* → `banner` *(if bugs found)* → `daredevil` *(Verify)* |
 | **Messy legacy god-module** | `reed` *(Architect)* → `stark` *(Build)* → `daredevil` *(Review + Verify)* |
@@ -224,7 +235,7 @@ for d in "$(pwd)"/skills/*; do ln -sfn "$d" ~/.claude/skills/"$(basename "$d")";
 ```
 
 ### Claude Code Plugin Marketplace (Optional)
-Includes [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json) and [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) (`v1.1.0`) for native Claude Code plugin installation.
+Includes [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json) and [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) (`v1.2.0`) for native Claude Code plugin installation.
 
 ---
 

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Taskmaster"
+  short_description: "Deep-dive real GitHub repos & prior-art apps in code and distill a clean-room MVP blueprint for your app."
+policy:
+  allow_implicit_invocation: false

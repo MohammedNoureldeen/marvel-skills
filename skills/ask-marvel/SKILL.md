@@ -13,6 +13,7 @@ Size the work first, pick the leanest path, and skip ceremony when direct execut
 |---|---|---|
 | **S (Small)** | ≤3 files, reversible, concrete goal, no trade-off or grill requested | **Just do it.** List ≤3 `[assumed]` lines and execute directly. |
 | **Decision** | Comparing 2–4 approaches ("A vs B", "should we", "pre-mortem") | **`strange`** (single-turn call) |
+| **Prior Art** | Research how GitHub repos/apps build a feature & distill an MVP for our app | **`taskmaster`** (code-level prior-art → MVP) |
 | **Fuzzy / Learn** | Unclear problem/requirements, greenfield scope, or wants mentoring | **`xavier`** (bounded grill or mentor) |
 | **Bug / Slow** | Failing test, crash, race condition, wrong output, or perf regression | **`banner`** (repro loop → root cause) |
 | **Build / Proto** | Concrete feature/bugfix via TDD, or throwaway design prototype | **`stark`** (vertical-slice TDD or prototype) |

@@ -1,14 +1,14 @@
 {
   "name": "marvel-local",
-  "description": "Local marketplace for the Marvel v1.1 agent skills suite",
+  "description": "Local marketplace for the Marvel v1.2 agent skills suite",
   "owner": {
     "name": "Marvel Skills"
   },
   "plugins": [
     {
       "name": "marvel",
-      "description": "11 lean, token-disciplined Marvel character skills (ask-marvel, xavier, strange, banner, stark, hawkeye, reed, daredevil, fury, jarvis, shuri)",
-      "version": "1.1.0",
+      "description": "12 lean, token-disciplined Marvel character skills (ask-marvel, xavier, strange, taskmaster, banner, stark, hawkeye, reed, daredevil, fury, jarvis, shuri)",
+      "version": "1.2.0",
       "source": "./"
     }
   ]
